@@ -20,7 +20,7 @@ public class ProductController {
 
     @GetMapping("/{id}")
     public Product getProductById(@PathVariable Long id){
-        return productService.getProductById(id).orElse(null);
+        return productService.getProductById(id);
     }
 
     // Product is abstract, but @JsonTypeInfo(DEDUCTION) on Product lets Jackson pick the concrete subclass.

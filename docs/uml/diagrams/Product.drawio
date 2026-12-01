@@ -159,7 +159,7 @@
             <mxGeometry height="6" width="6" x="8" y="6.5" as="geometry" />
           </mxCell>
         </UserObject>
-        <UserObject label="getProductById(id : Long) : Optional&amp;lt;Product&amp;gt;" plantUmlId="mb_32" plantUmlBaseStyle="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" plantUmlBaseValue="getProductById(id : Long) : Optional&amp;lt;Product&amp;gt;" id="wCOwmMRCjL-WmMd3RIFp-32">
+        <UserObject label="getProductById(id : Long) : Product" plantUmlId="mb_32" plantUmlBaseStyle="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" plantUmlBaseValue="getProductById(id : Long) : Product" id="wCOwmMRCjL-WmMd3RIFp-32">
           <mxCell parent="wCOwmMRCjL-WmMd3RIFp-23" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=20;spacingRight=4;overflow=hidden;rotatable=0;fillColor=none;strokeColor=none;fontSize=14;fontColor=#000000;fontStyle=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;" vertex="1">
             <mxGeometry height="19" width="320" y="102.5" as="geometry" />
           </mxCell>
